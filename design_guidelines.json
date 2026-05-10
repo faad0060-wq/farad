@@ -1,0 +1,97 @@
+{
+  "theme": "Light",
+  "archetype": "5 (Jewel & Luxury - Light variant)",
+  "vibe": "Luxurious, Majestic, Trustworthy, Modern Saudi Real Estate",
+  "typography": {
+    "primary_font": "Tajawal",
+    "fallback_font": "sans-serif",
+    "headings": {
+      "font_family": "Tajawal",
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-tight font-black",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-snug font-bold",
+      "h3": "text-2xl sm:text-3xl font-semibold",
+      "h4": "text-xl sm:text-2xl font-medium"
+    },
+    "body": {
+      "font_family": "Tajawal",
+      "base": "text-base leading-relaxed text-[#4A4A4A] font-light",
+      "large": "text-lg sm:text-xl leading-relaxed text-[#333333] font-light",
+      "small": "text-sm text-[#737373] tracking-wide"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#FDFBF7",
+      "secondary": "#F5F2EA",
+      "tertiary": "#EAE5D9"
+    },
+    "text": {
+      "primary": "#1A1A1A",
+      "secondary": "#4A4A4A",
+      "muted": "#737373",
+      "inverse": "#FFFFFF"
+    },
+    "brand": {
+      "primary": "#C6A87C",
+      "primary_hover": "#B3956A",
+      "secondary": "#2C3E50",
+      "accent": "#8C7355"
+    },
+    "border": {
+      "default": "#E5E0D8",
+      "focus": "#C6A87C"
+    }
+  },
+  "layout_and_spacing": {
+    "general": "Generous spacing. p-8, p-12, p-16 to create breathing room.",
+    "grid": "Bento style for features, asymmetrical for visual interest. grid-cols-1 md:grid-cols-12 with varied spans.",
+    "container": "max-w-7xl mx-auto px-6 lg:px-12",
+    "direction": "rtl"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#C6A87C] text-white hover:bg-[#B3956A] transition-colors px-8 py-4 rounded-none text-lg font-medium tracking-wide",
+      "outline": "border border-[#C6A87C] text-[#C6A87C] hover:bg-[#C6A87C] hover:text-white transition-colors px-8 py-4 rounded-none text-lg font-medium",
+      "ghost": "text-[#1A1A1A] hover:text-[#C6A87C] transition-colors"
+    },
+    "cards": {
+      "property_card": "bg-white border border-[#E5E0D8] overflow-hidden group hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300",
+      "image_container": "relative overflow-hidden aspect-[4/3]",
+      "image": "w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out"
+    },
+    "inputs": {
+      "default": "border border-[#E5E0D8] bg-transparent px-4 py-3 focus:outline-none focus:border-[#C6A87C] focus:ring-1 focus:ring-[#C6A87C] rounded-none w-full"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 backdrop-blur-xl bg-[#FDFBF7]/80 border-b border-[#E5E0D8] transition-all",
+      "links": "text-[#1A1A1A] hover:text-[#C6A87C] transition-colors font-medium text-lg"
+    }
+  },
+  "media": {
+    "hero_background": "https://images.unsplash.com/photo-1758798219572-512a03a60ce0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxzYXVkaSUyMGFyYWJpYSUyMHJpeWFkaCUyMG1vZGVybiUyMGFyY2hpdGVjdHVyZSUyMHNreWxpbmV8ZW58MHx8fHwxNzc4NDUyMTM1fDA&ixlib=rb-4.1.0&q=85",
+    "properties": [
+      "https://images.unsplash.com/photo-1774685110718-c5b4fe026144?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBtb2Rlcm4lMjB2aWxsYSUyMGFyY2hpdGVjdHVyZSUyMGV4dGVyaW9yfGVufDB8fHx8MTc3ODQ1MjEzNXww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1628744876490-19b035ecf9c3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBtb2Rlcm4lMjBpbnRlcmlvciUyMGRlc2lnbiUyMGxpdmluZyUyMHJvb218ZW58MHx8fHwxNzc4NDUyMTM5fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1622015663319-e97e697503ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBtb2Rlcm4lMjB2aWxsYSUyMGFyY2hpdGVjdHVyZSUyMGV4dGVyaW9yfGVufDB8fHx8MTc3ODQ1MjEzNXww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1757439402101-55d1da381e70?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBtb2Rlcm4lMjB2aWxsYSUyMGFyY2hpdGVjdHVyZSUyMGV4dGVyaW9yfGVufDB8fHx8MTc3ODQ1MjEzNXww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1672927936377-97d1be3976cd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBtb2Rlcm4lMjBpbnRlcmlvciUyMGRlc2lnbiUyMGxpdmluZyUyMHJvb218ZW58MHx8fHwxNzc4NDUyMTM5fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1694018359679-49465b4c0d61?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxzYXVkaSUyMGFyYWJpYSUyMHJpeWFkaCUyMG1vZGVybiUyMGFyY2hpdGVjdHVyZSUyMHNreWxpbmV8ZW58MHx8fHwxNzc4NDUyMTM1fDA&ixlib=rb-4.1.0&q=85"
+    ],
+    "about_image": "https://images.unsplash.com/photo-1622015663381-d2e05ae91b72?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBtb2Rlcm4lMjB2aWxsYSUyMGFyY2hpdGVjdHVyZSUyMGV4dGVyaW9yfGVufDB8fHx8MTc3ODQ1MjEzNXww&ixlib=rb-4.1.0&q=85"
+  },
+  "motion": {
+    "hover": "Subtle scale-up for images, background color shifts for buttons",
+    "page_load": "Fade in and slide up (staggered for lists)",
+    "scroll": "Parallax on hero image, fade in for sections on scroll"
+  },
+  "specific_instructions_for_main_agent": [
+    "Ensure the entire application is RTL (Right-to-Left). Use 'dir=\"rtl\"' on the root HTML element and apply appropriate RTL flex/grid utilities.",
+    "Do not use generic border radii on luxury elements; use sharp edges (rounded-none) or very subtle rounding (rounded-sm) for a sophisticated, architectural feel.",
+    "Use Lucide-React icons but keep them thin and elegant (stroke-width 1.5).",
+    "Implement Shadcn UI for forms, selects, and dialogs, but customize the styling heavily to match the theme (remove default rounded corners, apply the beige/gold color palette).",
+    "In the Hero section, use a gradient overlay (bg-gradient-to-t from-[#1A1A1A]/70 via-[#1A1A1A]/30 to-transparent or similar) over the background image to ensure the Arabic text is readable without obscuring the image completely.",
+    "For the 'Services' section, use a bento grid layout with generous padding and subtle hover effects.",
+    "Ensure all interactive elements have 'data-testid' attributes (e.g., data-testid='contact-submit-button').",
+    "Include 'Tajawal' font from Google Fonts in the application."
+  ]
+}
