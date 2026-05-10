@@ -1,0 +1,39 @@
+{
+  "summary": "Backend API testing for Sad Real Estate (ساد العقارية). All 26 pytest cases passed (100%). Covered: public properties list with all filters (city/type/purpose/price/featured/q), property detail + 404, stats, contact create (public)/list+delete (admin), JWT auth via httpOnly cookies AND Bearer token, login bad-credentials 401, /auth/me auth enforcement, logout cookie clearing, admin-only enforcement on property/contact CRUD, full CREATE→GET→UPDATE→GET→DELETE→GET 404 persistence chain for properties.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "POST /api/contact", "issue": "Returns 200 instead of 201 on create (cosmetic, follows existing project convention)"},
+      {"endpoint": "POST /api/properties (admin)", "issue": "Returns 200 instead of 201 on create (cosmetic)"},
+      {"endpoint": "/api/auth/login", "issue": "No brute force lockout implemented (playbook recommends 5-attempt lockout). Not in spec but flagged per playbook guideline."},
+      {"endpoint": "cookies", "issue": "secure=False on cookies; acceptable for preview HTTP, but should be True in production HTTPS."}
+    ]
+  },
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": [
+    "/app/backend/tests/backend_test.py",
+    "/app/test_reports/pytest/pytest_results.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py is a single 414-line file; acceptable now but split into routers (auth, properties, contact) before it grows.",
+    "No rate limiting / brute-force lockout on /auth/login — recommended per auth playbook.",
+    "bcrypt hash format verified ($2b$) via successful verify_password; seed_admin idempotent and updates password if changed (good).",
+    "httpOnly cookies set correctly with samesite=lax; secure=False is acceptable for preview but should be env-driven for prod.",
+    "CORS allow_origins defaults to '*' with allow_credentials=True — browsers reject this combo; ensure CORS_ORIGINS env is set to explicit origin in production.",
+    "MongoDB _id properly excluded in all queries (projections {'_id': 0}).",
+    "Input validation via Pydantic on all endpoints (good).",
+    "Email normalized to lowercase on login (good)."
+  ],
+  "updated_files": [
+    "/app/backend/tests/__init__.py",
+    "/app/backend/tests/backend_test.py"
+  ],
+  "success_rate": {"backend": "100%", "frontend": "not tested (backend-only request)"},
+  "test_credentials": "admin@sad.sa / Sad@2026 (verified working)",
+  "seed_data_creation": "Tests rely on startup-seeded 6 properties + admin. Test-created data (TEST_ prefix) is cleaned up by the same test class (delete contact, delete property).",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Backend fully green. For frontend testing, REACT_APP_BACKEND_URL=https://real-estate-ksa.preview.emergentagent.com; admin login at /admin/login (or similar) with admin@sad.sa / Sad@2026; auth uses httpOnly cookies (frontend must send credentials: 'include'/withCredentials: true). All API routes prefixed /api. 6 properties pre-seeded in cities الرياض/جدة/الدمام.",
+  "rca of the issue": "No issues. All endpoints behave per spec."
+}
